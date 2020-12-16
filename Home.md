@@ -1,1 +1,1 @@
-Welcome to the Ariel_OOP_2 wiki!
+![gg](https://github.com/Netflix/Hystrix/wiki/images/hystrix-logo-tagline-640.png)]]
