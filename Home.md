@@ -16,6 +16,7 @@ It is a pseudo game that was written in Java,in the game itself you can see how 
 this is a pokeball and trying to catch yellow dots and green ones is what the pokemon look like in the game.
 Also each pokeball tries to catch as many Pokemon as possible by finding the shortest path and finding the Pokemon with big scores
 
+
 <h4 id="login-optional-fields-2">
 
 # How it works
@@ -23,4 +24,5 @@ Also each pokeball tries to catch as many Pokemon as possible by finding the sho
 </h4>
 
 
-The game itself was based by implementing graph classes and also using the graphical interface gui
+The game itself was based by implementing graph classes and also using the graphical interface gui.
+The main function of shortPath, which was created so that the Pokeballs knew how to go along the shortest path to catch a Pokemon, used the algoritm  *"dijkstra"*
