@@ -11,6 +11,6 @@
 
 </h4>
 
-b bbbnbmn,
-\,mn,m./;/
-;
+It is a pseudo game that was written in Java,in the game itself you can see how red dots
+this is a pokeball and trying to catch yellow dots and green ones is what the pokemon look like in the game.
+
