@@ -25,4 +25,4 @@ Also each pokeball tries to catch as many Pokemon as possible by finding the sho
 
 
 The game itself was based by implementing graph classes and also using the graphical interface gui.
-The main function of  shortPath, which was created so that the Pokeballs knew how to go along the shortest path to catch a Pokemon, used the algoritm  *"dijkstra"*
+The main function of  shortPath, which was created so that the Pokeballs knew how to go along the shortest path to catch a Pokemon, used the algoritm  *"dijkstra"*its time comlexety ( O(|E|+|V|log|V|))
