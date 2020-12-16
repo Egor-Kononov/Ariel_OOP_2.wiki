@@ -1,4 +1,4 @@
-# Wekcome to the wiki of "The Pokemon Challenge"
+# Welcome to the wiki of "The Pokemon Challenge"
 ![](https://img.redbull.com/images/c_crop,x_264,y_0,h_1080,w_1620/c_fill,w_860,h_573/q_auto,f_auto/redbullcom/2018/07/12/a5cc38bb-3ec0-468e-aa2f-58c8c1c769a7/pokemon-pikachu)
 
 1 [What is "The Pokemon Challenge"][1]
