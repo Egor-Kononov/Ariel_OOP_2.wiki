@@ -37,9 +37,12 @@ we also used the Save and load functions to work with objects from the server(fo
 </h4>
 
 
-When starting the game, the first thing you will see will be a window where you will need to enter "id" and "level of game" and them press *"Start"*
+When starting the game, the first thing you will see will be a window(as in the first picture) where you will need to enter "id" and "level of game" and them press *"Start"*
 
 1.
 ![1](https://github.com/Guppi4/Poc/blob/master/wiki/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202020-12-20%20132252.png?raw=true)
+
+after you press the start button, the game will start and it should look like in the picture 2.
+
 2
 ![](https://github.com/Guppi4/Poc/blob/master/wiki/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202020-12-20%20132458.png?raw=true)
