@@ -2,13 +2,15 @@
 ![](https://img.redbull.com/images/c_crop,x_264,y_0,h_1080,w_1620/c_fill,w_860,h_573/q_auto,f_auto/redbullcom/2018/07/12/a5cc38bb-3ec0-468e-aa2f-58c8c1c769a7/pokemon-pikachu)
 
 
-1 [What is "The Pokemon Challenge"](#login-optional-fields)
+1 [What is "The Pokemon Challenge"?](#login-optional-fields)
 
-2 [How it works](#login-optional-fields-2)
+2 [How it works?](#login-optional-fields-2)
+
+3 [How can you run the game?](#login-optional-fields-3)
 
 <h4 id="login-optional-fields">
 
-# What is "The Pokemon Challenge"
+# What is "The Pokemon Challenge"?
 
 </h4>
 
@@ -19,7 +21,7 @@ Also each pokeball tries to catch as many Pokemon as possible by finding the sho
 
 <h4 id="login-optional-fields-2">
 
-# How it works
+# How it works?
 
 </h4>
 
@@ -27,3 +29,9 @@ Also each pokeball tries to catch as many Pokemon as possible by finding the sho
 The game itself was based by implementing graph classes and also using the graphical interface gui.
 The main function of  shortPath, which was created so that the Pokeballs knew how to go along the shortest path to catch a Pokemon, used the algoritm  *"dijkstra"*its time comlexety ( O(|E|+|V|log|V|))
 we also used the Save and load functions to work with objects from the server(for example, the Load function was used to download a Pokemon object graph object and Pokeball objects to create an Arena)
+
+<h4 id="login-optional-fields-3">
+
+# How can you run the game?
+
+</h4>
