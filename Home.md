@@ -1,4 +1,4 @@
-# Welcome to the wiki of "The Pokemon Challenge"
+![](https://github.com/Guppi4/Poc/blob/master/wiki/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202020-12-20%20132458.png?raw=true)# Welcome to the wiki of "The Pokemon Challenge"
 ![](https://img.redbull.com/images/c_crop,x_264,y_0,h_1080,w_1620/c_fill,w_860,h_573/q_auto,f_auto/redbullcom/2018/07/12/a5cc38bb-3ec0-468e-aa2f-58c8c1c769a7/pokemon-pikachu)
 
 
